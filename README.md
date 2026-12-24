@@ -1,6 +1,6 @@
 # Web agent reward audit
 
-I’m [Hammad Tariq](https://hammadtariq.com/), co-founder of [Jevlin](https://jevlin.ai/rl/). This is my companion project for the article **How our AI eval rewarded Claude for seeing the future**.
+I’m [Hammad Tariq](https://hammadtariq.com/), co-founder of [Jevlin](https://jevlin.ai/rl/). This is my companion project for the article [How our AI eval rewarded Claude for seeing the future](https://jevlin.ai/blog/web-agent-reward-design/).
 
 Use this Python tool to compare two sets of answers under two reward functions. One checks what was known at a cutoff. The other scores against outcomes collected later. On the included example, a change in the supplied documents earns nine extra points under one rule and loses twelve under the other.
 
@@ -110,8 +110,8 @@ To repeat the follow-up with the same Qwen digest, Ollama version and decoding s
 
 Run `python3 baselines.py` offline. The [script](baselines.py) checks two shortcuts against the saved data.
 
-- **Election calls.** Always answering “not called” gets 6/12 questions and 0/6 complete races right. Answering “called” from 07:00 UTC onward gets 10/12 questions and both cutoffs right on 4/6 races. We picked that hour after inspecting the [cutoffs](cases/README.md). The result illustrates how the choice of questions can give away the answer. It says nothing about how Claude answered. The script also reports the smaller subset with both page reads separately.
-- **Release dates.** A constant `2026-02-03` gets two of the six confirmed dates right. A constant `UNKNOWN` gets 12/18 overall. For these schedules we require more than two confirmed hits and more than twelve correct answers in total. The recorded Claude answers pass, while Qwen and both constant readers fail. Passing these checks alone cannot establish that a reader used the text.
+- **Election calls.** Always answering “not called” gets 6/12 questions and 0/6 complete races right. Answering “called” from 07:00 UTC onward gets 10/12 questions and both cutoffs right on 4/6 races. We picked that hour after inspecting the [cutoffs](cases/README.md). [The election write-up](https://hammadtariq.com/startups/matching-claudes-perfect-score-without-reading-the-question/) explains how the choice of questions can give away the answer. It says nothing about how Claude answered. The script also reports the smaller subset with both page reads separately.
+- **Release dates.** A constant `2026-02-03` gets two of the six confirmed dates right. A constant `UNKNOWN` gets 12/18 overall. For these schedules we require more than two confirmed hits and more than twelve correct answers in total. The recorded Claude answers pass, while Qwen and both constant readers fail. The [Python walkthrough on DEV](https://dev.to/hammadtariq/how-unknown-scored-1218-in-a-web-agent-eval-on-python-release-dates-lga) shows how to add these checks to CI. Passing them alone cannot establish that a reader used the text.
 
 ## What happened on real pages?
 
