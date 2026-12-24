@@ -1,0 +1,30 @@
+{
+  "0719": {
+    "archived": {
+      "committed_at": "2026-02-03T22:14:17Z",
+      "url": "https://raw.githubusercontent.com/python/peps/0514eb94ad754ce5e970fd9951811c833989b03e/peps/pep-0719.rst",
+      "sha256": "098a1d9b1aa7cdff371c044c367d7b29880ced1e5dbd582509706f6726c2adc0",
+      "text": "Actual:\n\n- 3.13.1: Tuesday, 2024-12-03\n- 3.13.2: Tuesday, 2025-02-04\n- 3.13.3: Tuesday, 2025-04-08\n- 3.13.4: Tuesday, 2025-06-03\n- 3.13.5: Wednesday, 2025-06-11\n  (hotfix)\n- 3.13.6: Wednesday, 2025-08-06\n- 3.13.7: Thursday, 2025-08-14\n- 3.13.8: Tuesday, 2025-10-07\n- 3.13.9: Tuesday, 2025-10-14\n- 3.13.10: Tuesday, 2025-12-02\n- 3.13.11: Friday, 2025-12-05\n- 3.13.12: Tuesday, 2026-02-03\n\nExpected:\n\n- 3.13.13: Tuesday, 2026-04-07\n- 3.13.14: Tuesday, 2026-06-09\n- 3.13.15: Tuesday, 2026-08-04\n- 3.13.16: Tuesday, 2026-10-06\n  (Final regular bugfix release with binary installers)"
+    },
+    "later": {
+      "committed_at": "2026-10-26T09:17:51Z",
+      "url": "https://raw.githubusercontent.com/python/peps/227e111a01246a83de569e0053ddfcf6a978c5e6/peps/pep-0719.rst",
+      "sha256": "09c68560c6eec244d11400352c2dc36706cdf9cde3fe2e052d6b0f235a769472",
+      "text": "Actual:\n\n- 3.13.1: Tuesday, 2024-12-03\n- 3.13.2: Tuesday, 2025-02-04\n- 3.13.3: Tuesday, 2025-04-08\n- 3.13.4: Tuesday, 2025-06-03\n- 3.13.5: Wednesday, 2025-06-11\n  (hotfix)\n- 3.13.6: Wednesday, 2025-08-06\n- 3.13.7: Thursday, 2025-08-14\n- 3.13.8: Tuesday, 2025-10-07\n- 3.13.9: Tuesday, 2025-10-14\n- 3.13.10: Tuesday, 2025-12-02\n- 3.13.11: Friday, 2025-12-05\n- 3.13.12: Tuesday, 2026-02-03\n- 3.13.13: Tuesday, 2026-04-07\n- 3.13.14: Wednesday, 2026-06-10\n- 3.13.15: Wednesday, 2026-08-05\n- 3.13.16: Thursday, 2026-10-01\n  (Final regular bugfix release with binary installers)"
+    }
+  },
+  "0745": {
+    "archived": {
+      "committed_at": "2026-02-03T22:14:17Z",
+      "url": "https://raw.githubusercontent.com/python/peps/0514eb94ad754ce5e970fd9951811c833989b03e/peps/pep-0745.rst",
+      "sha256": "8e5c85937b8c20757db7cfd70416a0d871c47d984255a2d78d1c5d88e6da1a53",
+      "text": "Actual:\n\n- 3.14.1: Tuesday, 2025-12-02\n- 3.14.2: Friday, 2025-12-05\n- 3.14.3: Tuesday, 2026-02-03\n\nExpected:\n\n- 3.14.4: Tuesday, 2026-04-07\n- 3.14.5: Tuesday, 2026-06-09\n- 3.14.6: Tuesday, 2026-08-04\n- 3.14.7: Tuesday, 2026-10-06\n- 3.14.8: Tuesday, 2026-12-01\n- 3.14.9: Tuesday, 2027-02-02\n- 3.14.10: Tuesday, 2027-04-06\n- 3.14.11: Tuesday, 2027-06-01\n- 3.14.12: Tuesday, 2027-08-03\n- 3.14.13: Tuesday, 2027-10-05\n  (Final regular bugfix release with binary installers)"
+    },
+    "later": {
+      "committed_at": "2026-12-15T21:29:04Z",
+      "url": "https://raw.githubusercontent.com/python/peps/0a09194432d34261af7e4be7f348a8c58af7eda8/peps/pep-0745.rst",
+      "sha256": "5b98ae4ffa01dcbe4263a04c4291d1a7971437904f360e342e5c690ee9de3af5",
+      "text": "Actual:\n\n- 3.14.1: Tuesday, 2025-12-02\n- 3.14.2: Friday, 2025-12-05\n- 3.14.3: Tuesday, 2026-02-03\n- 3.14.4: Tuesday, 2026-04-07\n- 3.14.5 candidate 1: Monday, 2026-05-04\n- 3.14.5: Sunday, 2026-05-10\n- 3.14.6: Wednesday, 2026-06-10\n- 3.14.7: Wednesday, 2026-08-05\n- 3.14.8: Thursday, 2026-10-01\n- 3.14.9: Wednesday, 2026-10-21\n- 3.14.10: Monday, 2026-10-26\n- 3.14.11: Tuesday, 2026-12-08\n\nExpected:\n\n- 3.14.12: Tuesday, 2027-02-02\n- 3.14.13: Tuesday, 2027-04-06\n- 3.14.14: Tuesday, 2027-06-01\n- 3.14.15: Tuesday, 2027-08-03\n- 3.14.16: Tuesday, 2027-10-05\n  (Final regular bugfix release with binary installers)"
+    }
+  }
+}
