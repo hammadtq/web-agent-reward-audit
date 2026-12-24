@@ -1,6 +1,6 @@
 # Web agent reward audit
 
-I’m [Hammad Tariq](https://hammadtariq.com/), co-founder of [Jevlin](https://jevlin.ai/rl/). This is my companion project for the article [How our AI eval rewarded Claude for seeing the future](https://jevlin.ai/blog/web-agent-reward-design/).
+I’m [Hammad Tariq](https://hammadtariq.com/), co-founder of [Jevlin](https://jevlin.ai/), a web search API for AI agents. This is my companion project for the article [How our AI eval rewarded Claude for seeing the future](https://jevlin.ai/blog/web-agent-reward-design/).
 
 Use this Python tool to compare two sets of answers under two reward functions. One checks what was known at a cutoff. The other scores against outcomes collected later. On the included example, a change in the supplied documents earns nine extra points under one rule and loses twelve under the other.
 
@@ -121,7 +121,7 @@ In [a separate election audit](FIELD.md), Jevlin CLI returned eleven usable pair
 
 Use the same historical boundary for the search and every subsequent read. Retain the actual capture timestamp. Treat a missing capture as missing. Inspect the snippets and passages the model saw. A document can mention a future plan without disclosing the outcome.
 
-[Jevlin](https://jevlin.ai/rl/) offers historical web search in early access. Its [run key](https://docs.jevlin.ai/api/run-keys) can enforce a date and retrieval budget on both tools. A run key has no effect on a separate browser or HTTP client. Restrict those paths in the harness.
+Jevlin offers [historical web search for RL and agent evaluations](https://jevlin.ai/rl/) in early access. Its [run key](https://docs.jevlin.ai/api/run-keys) can enforce a date and retrieval budget on both tools. A run key has no effect on a separate browser or HTTP client. Restrict those paths in the harness.
 
 The [optional paired collector](JEVLIN.md) makes one dated search per question. It uses the same first URL in both arms, with separate credentials for the live control. Preview the full request plan for the [12 AP questions](cases/README.md) without installing the SDK or spending credit.
 
